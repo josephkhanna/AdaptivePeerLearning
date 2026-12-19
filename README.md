@@ -1,5 +1,9 @@
 # Adaptive Peer Learning
 
+## Prototype
+
+[View Interactive Figma Prototype](https://www.figma.com/proto/RWpql8TgAXe9sh6eaddcrN/6750-final-redesign?node-id=38-4&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=38%3A4&show-proto-sidebar=1)
+
 ## Description
 
 Adaptive Peer Learning is an AI-assisted learning system prototype designed to support reciprocal collaboration between college students. The system helps students establish individual and shared learning objectives, coordinate study sessions, receive personalized AI guidance, and adapt future sessions based on learning progress and feedback.
@@ -31,10 +35,6 @@ Adaptive Peer Learning is an AI-assisted learning system prototype designed to s
 - Participants valued collaborative goal-setting and personalized learning support.
 - Frequent AI interventions introduced potential cognitive overload and interrupted natural peer interactions.
 - Navigation clarity, user autonomy, and explainability emerged as key priorities for subsequent design iterations.
-  
-## Prototype
-
-[View Interactive Figma Prototype](https://www.figma.com/proto/RWpql8TgAXe9sh6eaddcrN/6750-final-redesign?node-id=38-4&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=38%3A4&show-proto-sidebar=1)
 
 ## Limitations
 
